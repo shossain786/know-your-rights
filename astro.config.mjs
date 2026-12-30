@@ -15,6 +15,10 @@ export default defineConfig({
       sidebar: [
         { slug: 'arrest' },
         { slug: 'fir' },
+        { slug: 'harassment' },
+        { slug: 'work' },
+        { slug: 'money' },
+        { slug: 'property' },
         { slug: 'helplines' },
       ],
     }),

@@ -14,6 +14,7 @@ On a phone, tap a number to call.
 | Children in danger, 24 hours | **[1098](tel:1098)** |
 | Online money fraud | **[1930](tel:1930)** |
 | Senior citizens | **[14567](tel:14567)** |
+| Unpaid wages and work problems, West Bengal (Shramik Sathi) | **[1800-103-0009](tel:18001030009)** |
 | Shopping and service complaints, 8 am to 8 pm | **[1915](tel:1915)** |
 | Help with complaints against banks (RBI) | **[14448](tel:14448)** |
 
@@ -57,6 +58,7 @@ Never share an OTP, PIN or password with a caller, even one who says they are fr
 - [National Commission for Women: helpline list](https://www.ncw.gov.in/other-useful-helplines/) (112, 181, 1098, 1930, 14490)
 - [Department of Empowerment of Persons with Disabilities: helpline list](https://depwd.gov.in/en/others-helplines/) (14567)
 - [National Consumer Helpline](https://consumerhelpline.gov.in/public/about) (1915)
+- [West Bengal Labour Department: contact](https://labour.wb.gov.in/contactus) (1800-103-0009)
 - [RBI Ombudsman questions and answers](https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=153) (14448)
 - [NALSA questions and answers](https://nalsa.gov.in/faqs/) (15100, who can get legal aid, how to apply)
 - [West Bengal State Legal Services Authority: contact](https://westbengal.nalsa.gov.in/contact-us/)

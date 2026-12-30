@@ -11,6 +11,10 @@ Simple legal information for ordinary people in India, with local details for We
 
 - [Someone is being arrested or called by the police](./arrest/)
 - [I want to report a crime, or the police refused my complaint](./fir/)
+- [Someone is threatening, harassing or hurting me](./harassment/)
+- [My employer has not paid me](./work/)
+- [Loan agents are troubling me, or I lost money online](./money/)
+- [I have a rent or property problem](./property/)
 - [I need a phone number or a free lawyer](./helplines/)
 
 :::caution[Please read]
