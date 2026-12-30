@@ -1,0 +1,37 @@
+---
+// Starlight's footer, plus a "Report a mistake" link that opens a filled-in GitHub issue.
+import Default from '@astrojs/starlight/components/Footer.astro';
+
+const bn = Astro.currentLocale === 'bn';
+const { entry } = Astro.locals.starlightRoute;
+const text = bn
+  ? {
+      link: 'এই পাতায় ভুল জানান',
+      note: 'GitHub অ্যাকাউন্ট লাগবে। আপনার লেখা সবাই দেখতে পাবে, তাই নিজের নাম, ফোন নম্বর বা মামলার তথ্য লিখবেন না। আইনি সাহায্যের জন্য 15100 নম্বরে ফোন করুন।',
+      title: `ভুল জানাচ্ছি: ${entry.data.title}`,
+      body: 'কোন তথ্যটি ভুল বা পুরনো?\n\n\nঠিক তথ্যটি কী? (জানলে সূত্র দিন)\n\n\n(এটি সবাই দেখতে পাবে। নিজের বা মামলার ব্যক্তিগত তথ্য লিখবেন না।)',
+    }
+  : {
+      link: 'Report a mistake on this page',
+      note: 'Needs a GitHub account. Anyone can read what you write, so leave out your name, phone number and case details. For legal help, call 15100.',
+      title: `Mistake: ${entry.data.title}`,
+      body: 'What is wrong or out of date?\n\n\nWhat is correct? (Add a source if you know one)\n\n\n(This is public. Do not include personal or case details.)',
+    };
+const params = new URLSearchParams({
+  title: text.title,
+  body: `${text.body}\n\nPage: ${Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url.pathname}`,
+});
+const href = `https://github.com/shossain786/know-your-rights/issues/new?${params}`;
+---
+
+<p class="report"><a href={href}>{text.link}</a><br /><small>{text.note}</small></p>
+<Default><slot /></Default>
+
+<style>
+  .report {
+    margin-top: 3rem;
+    font-size: var(--sl-text-sm);
+    line-height: 1.7;
+    color: var(--sl-color-gray-3);
+  }
+</style>

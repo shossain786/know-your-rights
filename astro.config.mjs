@@ -14,6 +14,7 @@ export default defineConfig({
         root: { label: 'English', lang: 'en' },
         bn: { label: 'বাংলা', lang: 'bn' },
       },
+      components: { Footer: './src/components/Footer.astro' },
       customCss: ['./src/styles/custom.css'],
       sidebar: [
         { slug: 'arrest' },
@@ -22,6 +23,8 @@ export default defineConfig({
         { slug: 'work' },
         { slug: 'money' },
         { slug: 'property' },
+        { slug: 'consumer' },
+        { slug: 'rti' },
         { slug: 'helplines' },
       ],
     }),
