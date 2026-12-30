@@ -1,0 +1,8 @@
+/* Uses Bengali fonts already on the device, so nothing is downloaded. */
+:root {
+  --sl-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Bengali',
+    'Bangla Sangam MN', 'Nirmala UI', sans-serif;
+}
+/* Bengali letters are taller, so they need more room between lines. */
+:lang(bn) .sl-markdown-content { line-height: 1.9; }
+:lang(bn) :is(h1, h2, h3) { line-height: 1.45; }
