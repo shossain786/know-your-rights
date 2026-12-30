@@ -10,6 +10,8 @@ description: When wages must be paid, what can be deducted, and how to claim unp
 4. Go to your local labour office and file a claim. You have **three years** from when the claim arose.
 :::
 
+**Letter to copy:** [ask your employer for unpaid wages](../letters/)
+
 The main law is the **Code on Wages, 2019**. It has applied since 21 November 2025.
 
 ## When wages must be paid

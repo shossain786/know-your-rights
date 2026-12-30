@@ -10,6 +10,8 @@ description: Rights of tenants and landlords in West Bengal, and checks before b
 4. Call legal aid: [15100](tel:15100).
 :::
 
+**Letter to copy:** [ask for your rent deposit back](../letters/)
+
 ## First, check which law covers you
 
 The **West Bengal Premises Tenancy Act, 1997** gives tenants strong protection, but only up to certain rents:

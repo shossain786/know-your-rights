@@ -14,6 +14,8 @@ export default defineConfig({
         root: { label: 'English', lang: 'en' },
         bn: { label: 'বাংলা', lang: 'bn' },
       },
+      // Wrap long lines in the sample letters so phones need no sideways scrolling.
+      expressiveCode: { defaultProps: { wrap: true } },
       components: { Footer: './src/components/Footer.astro' },
       customCss: ['./src/styles/custom.css'],
       sidebar: [
@@ -25,6 +27,7 @@ export default defineConfig({
         { slug: 'property' },
         { slug: 'consumer' },
         { slug: 'rti' },
+        { slug: 'letters' },
         { slug: 'helplines' },
       ],
     }),

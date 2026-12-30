@@ -55,15 +55,13 @@ The Superintendent of Police
 
 Subject: Refusal to register my complaint
 
-On [date] at [time], I went to [police station] to report the
-following incident:
+On [date] at [time], I went to [police station] to report the following incident:
 
 [What happened, where, when, and who was involved]
 
 The officer on duty, [name, if known], did not register my complaint.
 
-I request you to take action under section 173(4) of the Bharatiya
-Nagarik Suraksha Sanhita, 2023.
+I request you to take action under section 173(4) of the Bharatiya Nagarik Suraksha Sanhita, 2023.
 
 Copies of my documents are attached.
 

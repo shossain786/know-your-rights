@@ -51,8 +51,7 @@ I bought [product or service] on [date] for Rs. [amount].
 
 The problem is: [describe the problem]
 
-I request you to [repair / replace / refund Rs. ____] within 15 days.
-If this is not resolved, I will approach the Consumer Commission.
+I request you to [repair / replace / refund Rs. ____] within 15 days. If this is not resolved, I will approach the Consumer Commission.
 
 Copies of the bill and photos are attached.
 

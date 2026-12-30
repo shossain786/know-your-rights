@@ -12,6 +12,8 @@ description: What loan recovery agents cannot do, and what to do if you lose mon
 Do all of this the same day if you can, and **within five days** at most.
 :::
 
+**Letters to copy:** [report fraud to your bank or the police, or complain about a recovery agent](../letters/)
+
 ## Online fraud: can you get your money back?
 
 New RBI rules apply to transactions **on or after 1 January 2027**. The details below are from the rules for commercial banks. RBI issued similar rules for other types of banks.

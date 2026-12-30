@@ -17,6 +17,7 @@ Simple legal information for ordinary people in India, with local details for We
 - [I have a rent or property problem](./property/)
 - [I bought something bad, or cannot get a refund](./consumer/)
 - [A government office is not answering me](./rti/)
+- [I need a letter I can copy](./letters/)
 - [I need a phone number or a free lawyer](./helplines/)
 
 :::caution[Please read]

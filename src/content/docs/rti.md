@@ -62,11 +62,9 @@ Subject: Application under the Right to Information Act, 2005
 
 Please give me the following information:
 
-1. The action taken each day on my application no. [number]
-   dated [date] for [subject].
+1. The action taken each day on my application no. [number] dated [date] for [subject].
 2. The names and designations of the officers who handled it.
-3. The time limit for deciding such applications, and a copy of
-   the rule or order.
+3. The time limit for deciding such applications, and a copy of the rule or order.
 4. Certified copies of all notes and letters on this file.
 
 I am a citizen of India. I have attached the fee of Rs. 10 by
